@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply font-sans bg-slate-50 text-slate-900;
+}
+
+.dark body {
+  @apply font-sans bg-slate-900 text-slate-100;
+}
+
+/* Headings use Poppins for a modern UI look */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto;
+}
+
+/* Use JetBrains Mono for code/mono sections */
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+}
+
+/* TEMP DEBUG: Visual check that CSS is loaded - remove after verification */
+body {
+  background: rgb(157, 231, 127) !important;
+}
