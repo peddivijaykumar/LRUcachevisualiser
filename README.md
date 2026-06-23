@@ -1,32 +1,19 @@
-# LRU Cache Visualiser
+# LRU Cache Visualiser (Java + Thymeleaf)
 
-Interactive LRU cache visualiser built with React, TypeScript, Vite, Tailwind CSS and Framer Motion.
+This repository now contains a minimal, dependency-free Java HTTP server that serves a static HTML/CSS UI and provides server-side LRU cache operations (no frontend JavaScript required).
 
-Quick start:
+Quick start (requires JDK 17+):
 
-1. Install dependencies
-
-```bash
-npm install
+```powershell
+mkdir out
+javac -d out src/main/java/com/example/lrucache/*.java
+java -cp out com.example.lrucache.Main
 ```
 
-2. Run dev server
-
-```bash
-npm run dev
-```
-
-3. Build for production
-
-```bash
-npm run build
-```
-
-Deployment:
-- This is a static client-side app. You can deploy the `dist/` output to Vercel or Netlify. On Vercel, just connect the repo; build command: `npm run build`, output directory: `dist`.
+Open http://localhost:8080 in your browser.
 
 Project structure:
 
-- `src/utils/lru.ts` — LRU cache engine (HashMap + Doubly Linked List)
-- `src/store/useStore.ts` — Zustand store for state, history, replay
-- `src/components/*` — React UI components
+- `src/main/java/com/example/lrucache` — Java sources (`LRUCache`, `Main`)
+- `src/main/resources/static/styles.css` — Static CSS
+
